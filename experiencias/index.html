@@ -21,9 +21,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/site.css?v=a92d62da">
+<link rel="stylesheet" href="../css/site.css?v=409de30f">
 </head>
 <body class="expp">
+<div class="aviso-dia" id="aviso-dia" role="status" hidden><span></span></div>
 <a class="sr" href="#main">Saltar al contenido</a>
 <header class="top" id="top">
  <div class="wrap">
@@ -32,18 +33,18 @@
    <span>Virgen de las Nieves<small>Hoya de la Mora, desde 1988</small></span>
   </a>
   <nav class="nav" aria-label="Menú">
-   <a href="../#material">Material y precios</a><a href="../#opiniones">Opiniones</a><a href="../experiencias/" aria-current="page">Experiencias</a><a href="../#donde">Dónde estamos</a><a href="../#quienes-somos">Quiénes somos</a><a href="../#preguntas">Preguntas</a>
+   <a href="../#material">Material y precios</a><a href="../#opiniones">Opiniones</a><a href="../experiencias/" aria-current="page">Experiencias</a><a href="../#donde">Dónde estamos</a><a href="../quienes-somos/">Quiénes somos</a><a href="../#preguntas">Preguntas</a>
   </nav>
   <div class="lang" role="group" aria-label="Idioma">
    <a href="../experiencias/" hreflang="es" lang="es" aria-current="page">ES</a>
    <a href="../en/experiences/" hreflang="en" lang="en" >EN</a>
   </div>
-  <a class="btn btn-rojo btn-top" href="../reservar/" data-book aria-label="Mi reserva"><span class="trineo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a3 3 0 0 1 3 3v1H6a2 2 0 0 1-2-2V9z"/><path d="M7 13v3M15 13v3"/><path d="M3 18.5c3 .9 13.5.9 17.5 0a2 2 0 0 0 1.5-2"/></svg><span class="cuenta" data-cuenta>0</span></span><span class="txt">Mi reserva</span></a>
+  <a class="btn btn-rojo btn-top" href="../reservar/" data-book aria-label="Reservar"><span class="trineo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a3 3 0 0 1 3 3v1H6a2 2 0 0 1-2-2V9z"/><path d="M7 13v3M15 13v3"/><path d="M3 18.5c3 .9 13.5.9 17.5 0a2 2 0 0 0 1.5-2"/></svg><span class="cuenta" data-cuenta>0</span></span><span class="txt">Mi reserva</span><span class="txt-m">Reservar</span></a>
   <button class="hamb" type="button" id="hamb" aria-expanded="false" aria-controls="menu-movil" aria-label="Menú"><span></span><span></span><span></span></button>
  </div>
  <nav class="menu-movil" id="menu-movil" aria-label="Menú" hidden>
   <a href="../#inicio">Inicio</a>
-  <a href="../#material">Material y precios</a><a href="../#como-funciona">Cómo funciona</a><a href="../#opiniones">Opiniones</a><a href="../experiencias/">Experiencias</a><a href="../#donde">Dónde estamos</a><a href="../#quienes-somos">Quiénes somos</a><a href="../#preguntas">Preguntas</a>
+  <a href="../#material">Material y precios</a><a href="../#como-funciona">Cómo funciona</a><a href="../#opiniones">Opiniones</a><a href="../experiencias/">Experiencias</a><a href="../#donde">Dónde estamos</a><a href="../quienes-somos/">Quiénes somos</a><a href="../#preguntas">Preguntas</a>
   <a class="btn btn-rojo" href="../reservar/" data-book><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Reservar</a>
  </nav>
 </header>
@@ -53,7 +54,7 @@
  <div class="wrap">
   <a class="volver" href="../">← Volver a la web</a>
   <h1>Un día en la nieve <span class="s">en Hoya de la Mora</span></h1>
-  <p class="lead">Así se vive un día de trineo a 2.550 metros.</p>
+  <p class="lead">Así se vive un día de trineo a 2.550 metros.</p>
   <a class="btn btn-rojo" href="../reservar/" data-book><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Reservar</a>
  </div>
 </section>
@@ -68,14 +69,14 @@
   </article>
   <article class="momento rev inv">
    <div class="m-fotos">
-    <div class="mf-a"><img src="../img/familias-en-la-nieve-800.webp" srcset="../img/familias-en-la-nieve-480.webp 480w, ../img/familias-en-la-nieve-800.webp 800w, ../img/familias-en-la-nieve-1600.webp 1600w" sizes="(max-width:900px) 100vw, 40vw" alt="A mediodía" width="800" height="600" decoding="async" loading="lazy"></div>
-    <div class="mf-b"><img src="../img/muneco-de-nieve-800.webp" srcset="../img/muneco-de-nieve-480.webp 480w, ../img/muneco-de-nieve-800.webp 800w, ../img/muneco-de-nieve-1600.webp 1600w" sizes="(max-width:900px) 50vw, 22vw" alt="A mediodía" width="800" height="600" decoding="async" loading="lazy"></div>
+    <div class="mf-a"><img src="../img/familias-en-la-nieve-800.webp" srcset="../img/familias-en-la-nieve-480.webp 480w, ../img/familias-en-la-nieve-800.webp 800w, ../img/familias-en-la-nieve-1200.webp 1200w, ../img/familias-en-la-nieve-1600.webp 1600w" sizes="(max-width:900px) 100vw, 40vw" alt="A mediodía" width="800" height="600" decoding="async" loading="lazy"></div>
+    <div class="mf-b"><img src="../img/muneco-de-nieve-800.webp" srcset="../img/muneco-de-nieve-480.webp 480w, ../img/muneco-de-nieve-800.webp 800w, ../img/muneco-de-nieve-1200.webp 1200w, ../img/muneco-de-nieve-1600.webp 1600w" sizes="(max-width:900px) 50vw, 22vw" alt="A mediodía" width="800" height="600" decoding="async" loading="lazy"></div>
    </div>
    <div class="m-txt"><h2>A mediodía</h2><p class="lead">El sol calienta, la ladera se llena de familias y es la hora del muñeco de nieve, de las bolas y de comer algo con el Veleta delante.</p></div>
   </article>
   <article class="momento rev">
    <div class="m-fotos">
-    <div class="mf-a"><img src="../img/mar-de-nubes-pradollano-800.webp" srcset="../img/mar-de-nubes-pradollano-480.webp 480w, ../img/mar-de-nubes-pradollano-800.webp 800w, ../img/mar-de-nubes-pradollano-1600.webp 1600w" sizes="(max-width:900px) 100vw, 40vw" alt="Al atardecer" width="800" height="600" decoding="async" loading="lazy"></div>
+    <div class="mf-a"><img src="../img/mar-de-nubes-pradollano-800.webp" srcset="../img/mar-de-nubes-pradollano-480.webp 480w, ../img/mar-de-nubes-pradollano-800.webp 800w, ../img/mar-de-nubes-pradollano-1200.webp 1200w, ../img/mar-de-nubes-pradollano-1600.webp 1600w" sizes="(max-width:900px) 100vw, 40vw" alt="Al atardecer" width="800" height="600" decoding="async" loading="lazy"></div>
     <div class="mf-b"><img src="../img/ladera-rosada-atardecer-800.webp" srcset="../img/ladera-rosada-atardecer-480.webp 480w, ../img/ladera-rosada-atardecer-800.webp 800w, ../img/ladera-rosada-atardecer-1600.webp 1600w" sizes="(max-width:900px) 50vw, 22vw" alt="Al atardecer" width="800" height="600" decoding="async" loading="lazy"></div>
    </div>
    <div class="m-txt"><h2>Al atardecer</h2><p class="lead">Las nubes se quedan por debajo y el cielo se vuelve rosa. Si te quedas hasta tarde, es la foto que te vas a llevar a casa.</p></div>
@@ -93,7 +94,7 @@
     <video data-src="../video/trineo-padre-e-hijo.mp4" poster="../video/trineo-padre-e-hijo.webp" muted loop playsinline preload="none" aria-label="Más momentos en la nieve"></video>
    </figure>
    <figure class="gv gv-foto rev">
-    <img src="../img/mar-de-nubes-sol-800.webp" srcset="../img/mar-de-nubes-sol-480.webp 480w, ../img/mar-de-nubes-sol-800.webp 800w, ../img/mar-de-nubes-sol-1600.webp 1600w" sizes="(max-width:820px) 100vw, 34vw" alt="Mar de nubes" width="800" height="600" decoding="async" loading="lazy">
+    <img src="../img/mar-de-nubes-sol-800.webp" srcset="../img/mar-de-nubes-sol-480.webp 480w, ../img/mar-de-nubes-sol-800.webp 800w, ../img/mar-de-nubes-sol-1200.webp 1200w, ../img/mar-de-nubes-sol-1600.webp 1600w" sizes="(max-width:820px) 100vw, 34vw" alt="Mar de nubes" width="800" height="600" decoding="async" loading="lazy">
    </figure>
    <figure class="gv rev">
     <video data-src="../video/caseta-al-sol.mp4" poster="../video/caseta-al-sol.webp" muted loop playsinline preload="none" aria-label="Más momentos en la nieve"></video>
@@ -105,7 +106,7 @@
  </div>
 </section>
 <section class="final">
- <img src="../img/trineo-valle-luz-800.webp" srcset="../img/trineo-valle-luz-480.webp 480w, ../img/trineo-valle-luz-800.webp 800w, ../img/trineo-valle-luz-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1200" decoding="async" loading="lazy">
+ <img src="../img/trineo-valle-luz-800.webp" srcset="../img/trineo-valle-luz-480.webp 480w, ../img/trineo-valle-luz-800.webp 800w, ../img/trineo-valle-luz-1200.webp 1200w, ../img/trineo-valle-luz-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1200" decoding="async" loading="lazy">
  <div class="wrap">
   <h2>¿Te ves aquí? <span class="s">Reserva tu día</span></h2>
   <p>Elige el día, el material y nosotros te lo dejamos preparado en la caseta.</p>
@@ -117,8 +118,8 @@
  <div class="wrap">
   <div class="pie-grid">
    <div class="pie-marca"><img class="logo" src="../img/logo-160.webp" alt="Logo Virgen de las Nieves" loading="lazy" width="84" height="84"><p class="pie-desde">Desde 1988</p><a class="btn btn-rojo" style="margin-top:16px" href="../reservar/" data-book><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Reservar</a></div>
-   <div class="pie-nav"><h2 class="pie-h">Menú</h2><p><a href="../#material">Material y precios</a></p><p><a href="../#opiniones">Opiniones</a></p><p><a href="../experiencias/">Experiencias</a></p><p><a href="../#donde">Dónde estamos</a></p><p><a href="../#quienes-somos">Quiénes somos</a></p><p><a href="../#preguntas">Preguntas</a></p><p><a href="../reservar/" data-book>Reservar</a></p></div>
-   <div class="pie-cont"><h2 class="pie-h">Contacto</h2><p><a href="https://wa.me/34697600852">WhatsApp 697 600 852</a></p><p>Carretera de Hoya de la Mora, 18196 Sierra Nevada (Granada)</p></div>
+   <div class="pie-nav"><h2 class="pie-h">Menú</h2><p><a href="../#material">Material y precios</a></p><p><a href="../#opiniones">Opiniones</a></p><p><a href="../experiencias/">Experiencias</a></p><p><a href="../#donde">Dónde estamos</a></p><p><a href="../quienes-somos/">Quiénes somos</a></p><p><a href="../#preguntas">Preguntas</a></p><p><a href="../reservar/" data-book>Reservar</a></p></div>
+   <div class="pie-cont"><h2 class="pie-h">Contacto</h2><p><a href="https://wa.me/34668504599">WhatsApp 668 504 599</a></p><p>Carretera de Hoya de la Mora, 18196 Sierra Nevada (Granada)</p><p class="pie-redes"><a href="https://www.tiktok.com/@virgen.de.las.nieves0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.6 4.6 0 0 1-4.4-4.7Z"/></svg>TikTok</a></p></div>
    <div class="pie-hor"><h2 class="pie-h">Horario</h2><p>Lun a jue: 9:00 a 17:00</p><p>Vie, sáb, dom y festivos: 8:00 a 18:00</p></div>
   </div>
   <div class="marca" aria-hidden="true">Virgen de las <span class="s">Nieves</span></div>
@@ -126,16 +127,17 @@
  </div>
 </footer>
 <button class="arriba" id="arriba" type="button" aria-label="Volver arriba" title="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<a class="wa" id="wa-flot" href="https://wa.me/34697600852?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20el%20alquiler." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg></a>
+<a class="wa" id="wa-flot" href="https://wa.me/34668504599?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20el%20alquiler." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg></a>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Ver foto ampliada" hidden>
  <div class="lb-caja">
   <button type="button" class="lb-x" data-lb-cerrar aria-label="Cerrar">×</button>
-  <img id="lb-img" alt="">
+  <div class="lb-foto"><img id="lb-img" alt=""><button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Foto anterior" hidden>‹</button><button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Foto siguiente" hidden>›</button><div class="lb-dots" id="lb-dots" aria-hidden="true" hidden></div></div>
   <div class="lb-pie"><b id="lb-nombre"></b><button type="button" class="btn btn-pino" id="lb-res"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Añadir</span></button></div>
  </div>
 </div>
+<div class="barra-res" id="barra-res" hidden><div><small>Trineos</small><b>desde 10 €</b></div><a class="btn btn-rojo" href="../reservar/" data-book>Reservar</a></div>
 <div class="aviso-add" id="aviso-add" role="status" hidden><span class="aa-txt"><b id="aa-nombre"></b> añadido a tu reserva</span><span class="aa-acc"><button type="button" class="btn btn-linea" id="aa-seguir">Seguir mirando</button><a class="btn btn-rojo" href="../reservar/" data-book>Finalizar reserva →</a></span></div>
-<script>window.VN={"lang": "es", "anadido": "Añadido", "anadir": "Añadir", "quitar": "Quitar uno", "ahora": "Ahora en Hoya de la Mora", "wx": {"sol": "soleado", "nubes": "nubes y claros", "cubierto": "cubierto", "niebla": "niebla", "lluvia": "lluvia", "nieve": "nevando", "tormenta": "tormenta"}, "alt_txt": "A 2.550 metros.", "root": "../", "wa": "34697600852", "maps_q": "Alquiler Virgen de las Nieves, Hoya de la Mora, Sierra Nevada", "maps_ll": "37.0937,-3.3868", "maps_url": "https://share.google/ktGNbixt7T6AP44g0", "festivos": ["2026-12-07", "2026-12-08", "2026-12-25", "2027-01-01", "2027-01-06", "2027-03-01", "2027-03-25", "2027-03-26"], "manana": "Mañana"};</script>
-<script src="../js/site.js?v=a92d62da" defer></script>
+<script>window.VN={"aviso_csv": "", "iban": "ES75 0182 5332 1302 0098 6129", "banco": "BBVA", "maxq": {"trineo-infantil": 6, "trineo-doble": 50, "trineo-cuadruple": 1, "snow": 10, "esqui": 10}, "lang": "es", "anadido": "Añadido", "anadir": "Añadir", "quitar": "Quitar uno", "ahora": "Ahora en Hoya de la Mora", "wx": {"sol": "soleado", "nubes": "nubes y claros", "cubierto": "cubierto", "niebla": "niebla", "lluvia": "lluvia", "nieve": "nevando", "tormenta": "tormenta"}, "alt_txt": "A 2.550 metros.", "root": "../", "wa": "34668504599", "maps_q": "Alquiler Virgen de las Nieves, Hoya de la Mora, Sierra Nevada", "maps_ll": "37.0937,-3.3868", "maps_url": "https://share.google/ktGNbixt7T6AP44g0", "festivos": ["2026-12-07", "2026-12-08", "2026-12-25", "2027-01-01", "2027-01-06", "2027-03-01", "2027-03-25", "2027-03-26", "2027-12-06", "2027-12-08", "2027-12-25"], "manana": "Mañana"};</script>
+<script src="../js/site.js?v=409de30f" defer></script>
 </body>
 </html>

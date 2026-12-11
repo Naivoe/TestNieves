@@ -21,9 +21,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preload" href="../../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../css/site.css?v=a92d62da">
+<link rel="stylesheet" href="../../css/site.css?v=409de30f">
 </head>
 <body class="book">
+<div class="aviso-dia" id="aviso-dia" role="status" hidden><span></span></div>
 <a class="sr" href="#main">Skip to content</a>
 <header class="top" id="top">
  <div class="wrap">
@@ -32,18 +33,18 @@
    <span>Virgen de las Nieves<small>Hoya de la Mora, since 1988</small></span>
   </a>
   <nav class="nav" aria-label="Menu">
-   <a href="../../en/#material">Gear and prices</a><a href="../../en/#opiniones">Reviews</a><a href="../../en/experiences/">Experiences</a><a href="../../en/#donde">Find us</a><a href="../../en/#quienes-somos">About us</a><a href="../../en/#preguntas">FAQ</a>
+   <a href="../../en/#material">Gear and prices</a><a href="../../en/#opiniones">Reviews</a><a href="../../en/experiences/">Experiences</a><a href="../../en/#donde">Find us</a><a href="../../en/about-us/">About us</a><a href="../../en/#preguntas">FAQ</a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
    <a href="../../reservar/" hreflang="es" lang="es" >ES</a>
    <a href="../../en/book/" hreflang="en" lang="en" aria-current="page">EN</a>
   </div>
-  <a class="btn btn-rojo btn-top" href="../../en/book/" data-book aria-current="page" aria-label="My booking"><span class="trineo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a3 3 0 0 1 3 3v1H6a2 2 0 0 1-2-2V9z"/><path d="M7 13v3M15 13v3"/><path d="M3 18.5c3 .9 13.5.9 17.5 0a2 2 0 0 0 1.5-2"/></svg><span class="cuenta" data-cuenta>0</span></span><span class="txt">My booking</span></a>
+  <a class="btn btn-rojo btn-top" href="../../en/book/" data-book aria-current="page" aria-label="Book"><span class="trineo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a3 3 0 0 1 3 3v1H6a2 2 0 0 1-2-2V9z"/><path d="M7 13v3M15 13v3"/><path d="M3 18.5c3 .9 13.5.9 17.5 0a2 2 0 0 0 1.5-2"/></svg><span class="cuenta" data-cuenta>0</span></span><span class="txt">My booking</span><span class="txt-m">Book</span></a>
   <button class="hamb" type="button" id="hamb" aria-expanded="false" aria-controls="menu-movil" aria-label="Menu"><span></span><span></span><span></span></button>
  </div>
  <nav class="menu-movil" id="menu-movil" aria-label="Menu" hidden>
   <a href="../../en/#inicio">Home</a>
-  <a href="../../en/#material">Gear and prices</a><a href="../../en/#como-funciona">How it works</a><a href="../../en/#opiniones">Reviews</a><a href="../../en/experiences/">Experiences</a><a href="../../en/#donde">Find us</a><a href="../../en/#quienes-somos">About us</a><a href="../../en/#preguntas">FAQ</a>
+  <a href="../../en/#material">Gear and prices</a><a href="../../en/#como-funciona">How it works</a><a href="../../en/#opiniones">Reviews</a><a href="../../en/experiences/">Experiences</a><a href="../../en/#donde">Find us</a><a href="../../en/about-us/">About us</a><a href="../../en/#preguntas">FAQ</a>
   <a class="btn btn-rojo" href="../../en/book/" data-book><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Book</a>
  </nav>
 </header>
@@ -52,7 +53,6 @@
  <div class="wrap">
   <a class="volver" href="../../en/" data-volver>← Back to the website</a>
   <h1>Book <span class="s">your gear</span></h1>
-  <p class="lead">No online payment.</p>
   <ol class="pasos-nav" id="pasos-nav">
    <li><button type="button" data-go="1" aria-current="step"><i>1</i><span>Day and time</span></button></li><li><button type="button" data-go="2" ><i>2</i><span>Gear</span></button></li><li><button type="button" data-go="3" ><i>3</i><span>Your details</span></button></li><li><button type="button" data-go="4" ><i>4</i><span>Review and send</span></button></li>
   </ol>
@@ -63,85 +63,82 @@
  <div class="wrap book-grid">
   <form class="book-main" id="form" novalidate onsubmit="return false">
    <div class="panel" data-step="1">
-    <h2>Which day and what time are you coming?</h2>
-    <p class="ayuda">You can book from tomorrow onwards. Bookings close at 23:59 the day before.</p>
+    <h2>Which day should we book for you?</h2>
     <span class="grupo-label" id="dia-l">Day</span>
     <div class="dias dias-book" id="dias" role="radiogroup" aria-labelledby="dia-l"></div>
     <label class="otra-fecha"><span>Another date</span><input type="date" id="f-fecha" name="fecha" aria-label="Another date"></label>
-    <p id="f-dia-info" class="dia-txt">Pick a day to see the opening hours.</p>
-    <div class="campo" style="margin-top:22px"><span class="grupo-label" id="hora-l">Pick-up time</span>
-     <div class="horas" id="horas" role="radiogroup" aria-labelledby="hora-l"><p class="ayuda">Choose the day first</p></div>
+    <p id="f-dia-info" class="dia-txt" hidden></p>
+    <div class="campo campo-hora" id="campo-hora" hidden><span class="grupo-label" id="hora-l">Pick-up time</span>
+     <div class="horas" id="horas" role="radiogroup" aria-labelledby="hora-l"></div>
      <div class="hora-sel"><select id="f-hora" aria-labelledby="hora-l" disabled><option value="">Choose the day first</option></select></div>
     </div>
     <p class="aviso" id="e1" hidden></p>
     <div class="nav-paso"><span></span><button class="btn btn-pino" type="button" data-next>Choose gear →</button></div>
    </div>
    <div class="panel" data-step="2" hidden>
-    <h2>What gear do you need?</h2>
+    <p class="cuando-chip" data-chip hidden></p>
+    <h2>What can we get ready?</h2>
     <div class="tabs-cat" role="tablist" aria-label="Filter gear">
      <button type="button" role="tab" data-tab="trineos" aria-selected="true">Sledges<span class="n" data-n="trineos" hidden></span></button><button type="button" role="tab" data-tab="nieve" aria-selected="false">Skis and snowboards<span class="n" data-n="nieve" hidden></span></button><button type="button" role="tab" data-tab="ropa" aria-selected="false">Snow clothing and boots<span class="n" data-n="ropa" hidden></span></button><button type="button" role="tab" data-tab="extras" aria-selected="false">Photo session<span class="n" data-n="extras" hidden></span></button>
     </div>
     <div class="tab-panel" data-panel="trineos" role="tabpanel" >
-     <p class="ayuda">1 hour, 2 hours or a full day. At weekends and on public holidays, hourly only.</p>
      <div class="campo dur" id="dur-box"><span class="grupo-label" id="dur-l">Sledge hire time</span>
       <div class="seg" role="group" aria-labelledby="dur-l"><button type="button" data-dur="h1" aria-pressed="false">1 hour</button><button type="button" data-dur="h2" aria-pressed="false">2 hours</button><button type="button" data-dur="dia" aria-pressed="false">Full day</button></div>
-      <p class="ayuda" id="dur-aviso" hidden>Weekend or public holiday: full day is not available.</p>
+      <p class="ayuda" id="dur-aviso" hidden>Friday, weekend or public holiday: full-day hire is not available.</p>
      </div>
      <div class="prods">
       <div class="prod" data-id="trineo-infantil">
-       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/trineo-infantil-1600.webp" data-nombre="Kids&#39; single sledge" aria-label="View larger photo: Kids&#39; single sledge"><img src="../../img/trineo-infantil-800.webp" srcset="../../img/trineo-infantil-480.webp 480w, ../../img/trineo-infantil-800.webp 800w, ../../img/trineo-infantil-1600.webp 1600w" sizes="(max-width:620px) 40vw, 200px" alt="" width="480" height="360" decoding="async" loading="lazy"></button></div>
-       <div class="pinfo"><h3>Kids&#39; single sledge</h3><p>Light and easy to steer, made for the little ones.</p><span class="pprecio" data-precio></span></div>
+       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/producto-trineo-infantil-1600.webp" data-nombre="Kids&#39; single sledge" aria-label="View larger photo: Kids&#39; single sledge"><img class="pmini" src="../../img/producto-trineo-infantil-t-160.webp" srcset="../../img/producto-trineo-infantil-t-160.webp 160w, ../../img/producto-trineo-infantil-t-320.webp 320w" sizes="(max-width:620px) 30vw, 160px" alt="" width="160" height="160" loading="lazy" decoding="async"></button></div>
+       <div class="pinfo"><h3>Kids&#39; single sledge</h3><span class="edad edad-txt">Up to age 10</span><p>More models available in the shop.</p><span class="pprecio" data-precio></span></div>
        <div class="stepper"><button type="button" data-m aria-label="Remove one: Kids&#39; single sledge">−</button><output aria-live="polite">0</output><button type="button" data-p aria-label="Add one: Kids&#39; single sledge">+</button></div>
       </div>
       <div class="prod" data-id="trineo-doble">
-       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/trineos-profesionales-freno-1600.webp" data-nombre="Double sledge" aria-label="View larger photo: Double sledge"><img src="../../img/trineos-profesionales-freno-800.webp" srcset="../../img/trineos-profesionales-freno-480.webp 480w, ../../img/trineos-profesionales-freno-800.webp 800w, ../../img/trineos-profesionales-freno-1600.webp 1600w" sizes="(max-width:620px) 40vw, 200px" alt="" width="480" height="360" decoding="async" loading="lazy"></button></div>
-       <div class="pinfo"><h3>Double sledge</h3><p>Ride two at a time. Professional sledge with iron brakes.</p><span class="pprecio" data-precio></span></div>
+       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/producto-trineo-doble-1600.webp" data-galeria="../../img/producto-trineo-doble-1600.webp|../../img/producto-trineo-doble-2-1600.webp|../../img/producto-trineo-doble-3-1600.webp|../../img/producto-trineo-doble-4-1600.webp" data-nombre="Double sledge" aria-label="View larger photo: Double sledge"><img class="pmini" src="../../img/producto-trineo-doble-t-160.webp" srcset="../../img/producto-trineo-doble-t-160.webp 160w, ../../img/producto-trineo-doble-t-320.webp 320w" sizes="(max-width:620px) 30vw, 160px" alt="" width="160" height="160" loading="lazy" decoding="async"></button></div>
+       <div class="pinfo"><h3>Double sledge</h3><span class="edad edad-txt">Age 10 and over</span><p>For adults and children aged 10 and over.</p><span class="pprecio" data-precio></span></div>
        <div class="stepper"><button type="button" data-m aria-label="Remove one: Double sledge">−</button><output aria-live="polite">0</output><button type="button" data-p aria-label="Add one: Double sledge">+</button></div>
       </div>
       <div class="prod" data-id="trineo-cuadruple">
-       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/trineos-de-colores-1600.webp" data-nombre="Four-seater sledge" aria-label="View larger photo: Four-seater sledge"><img src="../../img/trineos-de-colores-800.webp" srcset="../../img/trineos-de-colores-480.webp 480w, ../../img/trineos-de-colores-800.webp 800w, ../../img/trineos-de-colores-1600.webp 1600w" sizes="(max-width:620px) 40vw, 200px" alt="" width="480" height="360" decoding="async" loading="lazy"></button></div>
-       <div class="pinfo"><h3>Four-seater sledge</h3><p>Up to four people on the same run. A favourite with groups.</p><span class="pprecio" data-precio></span></div>
+       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/producto-trineo-cuadruple-1600.webp" data-galeria="../../img/producto-trineo-cuadruple-1600.webp|../../img/producto-trineo-cuadruple-arriba-1600.webp" data-nombre="Four-seater sledge" aria-label="View larger photo: Four-seater sledge"><img class="pmini" src="../../img/producto-trineo-cuadruple-t-160.webp" srcset="../../img/producto-trineo-cuadruple-t-160.webp 160w, ../../img/producto-trineo-cuadruple-t-320.webp 320w" sizes="(max-width:620px) 30vw, 160px" alt="" width="160" height="160" loading="lazy" decoding="async"></button></div>
+       <div class="pinfo"><h3>Four-seater sledge</h3><span class="edad edad-txt">Up to 4 people</span><p>Up to four people on the same run.</p><span class="pprecio" data-precio></span></div>
        <div class="stepper"><button type="button" data-m aria-label="Remove one: Four-seater sledge">−</button><output aria-live="polite">0</output><button type="button" data-p aria-label="Add one: Four-seater sledge">+</button></div>
       </div>
      </div>
     </div>
     <div class="tab-panel" data-panel="nieve" role="tabpanel" hidden>
-     <p class="ayuda">Full-day price, boots included.</p>
      <div class="prods">
       <div class="prod" data-id="snow">
        <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/alquiler-snowboard-sierra-nevada-1600.webp" data-nombre="Snowboard with boots" aria-label="View larger photo: Snowboard with boots"><img src="../../img/alquiler-snowboard-sierra-nevada-800.webp" srcset="../../img/alquiler-snowboard-sierra-nevada-480.webp 480w, ../../img/alquiler-snowboard-sierra-nevada-800.webp 800w, ../../img/alquiler-snowboard-sierra-nevada-1600.webp 1600w" sizes="(max-width:620px) 40vw, 200px" alt="" width="480" height="360" decoding="async" loading="lazy"></button></div>
-       <div class="pinfo"><h3>Snowboard with boots</h3><p>Board and boots for the whole day. We show you the basics before you start.</p><span class="pprecio" data-precio></span></div>
+       <div class="pinfo"><h3>Snowboard with boots</h3><p>Board and boots for the whole day. Boots in EU sizes 36 to 46. We show you the basics before you start.</p><span class="pprecio" data-precio></span></div>
        <div class="stepper"><button type="button" data-m aria-label="Remove one: Snowboard with boots">−</button><output aria-live="polite">0</output><button type="button" data-p aria-label="Add one: Snowboard with boots">+</button></div>
       </div>
       <div class="prod" data-id="esqui">
        <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/alquiler-esqui-iniciacion-1600.webp" data-nombre="Beginner skis with boots and poles" aria-label="View larger photo: Beginner skis with boots and poles"><img src="../../img/alquiler-esqui-iniciacion-800.webp" srcset="../../img/alquiler-esqui-iniciacion-480.webp 480w, ../../img/alquiler-esqui-iniciacion-800.webp 800w, ../../img/alquiler-esqui-iniciacion-1600.webp 1600w" sizes="(max-width:620px) 40vw, 200px" alt="" width="480" height="360" decoding="async" loading="lazy"></button></div>
-       <div class="pinfo"><h3>Beginner skis with boots and poles</h3><p>The full kit for your first steps on the snow.</p><span class="pprecio" data-precio></span></div>
+       <div class="pinfo"><h3>Beginner skis with boots and poles</h3><p>The full kit for your first steps on the snow. Boots in EU sizes 35 to 44.</p><span class="pprecio" data-precio></span></div>
        <div class="stepper"><button type="button" data-m aria-label="Remove one: Beginner skis with boots and poles">−</button><output aria-live="polite">0</output><button type="button" data-p aria-label="Add one: Beginner skis with boots and poles">+</button></div>
       </div>
      </div>
     </div>
     <div class="tab-panel" data-panel="ropa" role="tabpanel" hidden>
-     <p class="ayuda">Full-day price. Tell us the sizes when you book.</p>
      <div class="prods">
       <div class="prod" data-id="pantalon">
-       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/pantalon-de-nieve-zoom.webp" data-nombre="Snow trousers" aria-label="View larger photo: Snow trousers"><img src="../../img/pantalon-de-nieve-800.webp" srcset="../../img/pantalon-de-nieve-480.webp 480w, ../../img/pantalon-de-nieve-800.webp 800w, ../../img/pantalon-de-nieve-1600.webp 1600w" sizes="(max-width:620px) 40vw, 200px" alt="" width="480" height="360" decoding="async" loading="lazy"></button></div>
-       <div class="pinfo"><h3>Snow trousers</h3><p>Waterproof. Sizes from age 1 up to XXXL.</p><span class="pprecio" data-precio></span></div>
+       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/producto-pantalon-1600.webp" data-galeria="../../img/producto-pantalon-1600.webp|../../img/producto-pantalon-2-1600.webp|../../img/producto-pantalon-3-1600.webp|../../img/producto-pantalon-4-1600.webp|../../img/producto-pantalon-5-1600.webp" data-nombre="Snow trousers" aria-label="View larger photo: Snow trousers"><img class="pmini" src="../../img/producto-pantalon-t-160.webp" srcset="../../img/producto-pantalon-t-160.webp 160w, ../../img/producto-pantalon-t-320.webp 320w" sizes="(max-width:620px) 30vw, 160px" alt="" width="160" height="160" loading="lazy" decoding="async"></button></div>
+       <div class="pinfo"><h3>Snow trousers</h3><p>Sizes from 1–3 months up to XXXL.</p><span class="pprecio" data-precio></span></div>
        <div class="stepper"><button type="button" data-m aria-label="Remove one: Snow trousers">−</button><output aria-live="polite">0</output><button type="button" data-p aria-label="Add one: Snow trousers">+</button></div>
       </div>
       <div class="prod" data-id="mono">
-       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/alquiler-mono-nieve-infantil-1600.webp" data-nombre="Snowsuit" aria-label="View larger photo: Snowsuit"><img src="../../img/alquiler-mono-nieve-infantil-800.webp" srcset="../../img/alquiler-mono-nieve-infantil-480.webp 480w, ../../img/alquiler-mono-nieve-infantil-800.webp 800w, ../../img/alquiler-mono-nieve-infantil-1600.webp 1600w" sizes="(max-width:620px) 40vw, 200px" alt="" width="480" height="360" decoding="async" loading="lazy"></button></div>
-       <div class="pinfo"><h3>Snowsuit</h3><p>One piece, warm and dry. Sizes from age 1 up to L.</p><span class="pprecio" data-precio></span></div>
+       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/producto-mono-1600.webp" data-galeria="../../img/producto-mono-1600.webp|../../img/producto-mono-2-1600.webp|../../img/producto-mono-3-1600.webp" data-nombre="Snowsuit" aria-label="View larger photo: Snowsuit"><img class="pmini" src="../../img/producto-mono-t-160.webp" srcset="../../img/producto-mono-t-160.webp 160w, ../../img/producto-mono-t-320.webp 320w" sizes="(max-width:620px) 30vw, 160px" alt="" width="160" height="160" loading="lazy" decoding="async"></button></div>
+       <div class="pinfo"><h3>Snowsuit</h3><p>Sizes from age 1 up to L.</p><span class="pprecio" data-precio></span></div>
        <div class="stepper"><button type="button" data-m aria-label="Remove one: Snowsuit">−</button><output aria-live="polite">0</output><button type="button" data-p aria-label="Add one: Snowsuit">+</button></div>
       </div>
       <div class="prod" data-id="botas">
-       <div class="pfoto"><img src="../../img/logo-160.webp" alt="" class="sin" width="80" height="80" loading="lazy"></div>
-       <div class="pinfo"><h3>Snow boots (après-ski)</h3><p>Keep your feet dry. EU sizes 21 to 46.</p><span class="pprecio" data-precio></span></div>
+       <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/producto-botas-1600.webp" data-galeria="../../img/producto-botas-1600.webp|../../img/producto-botas-2-1600.webp" data-nombre="Snow boots (après-ski)" aria-label="View larger photo: Snow boots (après-ski)"><img class="pmini" src="../../img/producto-botas-t-160.webp" srcset="../../img/producto-botas-t-160.webp 160w, ../../img/producto-botas-t-320.webp 320w" sizes="(max-width:620px) 30vw, 160px" alt="" width="160" height="160" loading="lazy" decoding="async"></button></div>
+       <div class="pinfo"><h3>Snow boots (après-ski)</h3><p>EU sizes 23 to 46.</p><span class="pprecio" data-precio></span></div>
        <div class="stepper"><button type="button" data-m aria-label="Remove one: Snow boots (après-ski)">−</button><output aria-live="polite">0</output><button type="button" data-p aria-label="Add one: Snow boots (après-ski)">+</button></div>
       </div>
      </div>
+     <p class="nota-tienda">In the shop we sell snow trousers and boots.</p>
     </div>
     <div class="tab-panel" data-panel="extras" role="tabpanel" hidden>
-     <p class="ayuda">A keepsake of your day at Hoya de la Mora.</p>
      <div class="prods">
       <div class="prod" data-id="fotos">
        <div class="pfoto"><button type="button" class="pzoom" data-zoom="../../img/sesion-de-fotos-en-la-nieve-1600.webp" data-nombre="Snow photo session" aria-label="View larger photo: Snow photo session"><img src="../../img/sesion-de-fotos-en-la-nieve-800.webp" srcset="../../img/sesion-de-fotos-en-la-nieve-480.webp 480w, ../../img/sesion-de-fotos-en-la-nieve-800.webp 800w, ../../img/sesion-de-fotos-en-la-nieve-1600.webp 1600w" sizes="(max-width:620px) 40vw, 200px" alt="" width="480" height="360" decoding="async" loading="lazy"></button></div>
@@ -150,12 +147,12 @@
       </div>
      </div>
     </div>
-    <p class="nota-tienda">Gloves, hats, sunglasses and a little keepsake of Sierra Nevada to take home. You will find them at the hut.</p>
     <p class="aviso" id="e2" hidden></p>
     <div class="nav-paso"><button class="btn btn-linea" type="button" data-prev>← Back</button><button class="btn btn-pino" type="button" data-next>Your details →</button></div>
    </div>
    <div class="panel" data-step="3" hidden>
-    <h2>What name should we put the booking under?</h2>
+    <p class="cuando-chip" data-chip hidden></p>
+    <h2>Person making the booking</h2>
     <div class="campos">
      <div class="campo"><label for="f-nombre">Full name</label><input id="f-nombre" name="nombre" autocomplete="name" required></div>
      <div class="campo"><label for="f-tel">Phone (WhatsApp)</label>
@@ -166,25 +163,31 @@
        </select>
        <input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel-national" required maxlength="20" placeholder="7700 900123" aria-describedby="tel-ayuda">
       </div>
-      <p class="ayuda" id="tel-ayuda">Choose your country code and type your number.</p></div>
+      <p class="ayuda" id="tel-ayuda"></p></div>
      <div class="campo"><label for="f-personas">Number of people</label><input id="f-personas" name="personas" type="number" inputmode="numeric" min="1" max="30"></div>
      <div class="campo full" id="tallas-box" hidden><label for="f-tallas">Clothing and boot sizes</label><textarea id="f-tallas" name="tallas" placeholder="E.g. trousers size M and age 8, boots EU 38 and 31"></textarea></div>
-     <div class="campo full"><label for="f-coment">Comments <small>(optional)</small></label><textarea id="f-coment" name="coment" placeholder="Anything we should know"></textarea></div>
+     <details class="campo full coment" id="coment-box"><summary>Comments <small>(optional)</small></summary><textarea id="f-coment" name="coment" placeholder="Anything we should know" aria-label="Comments"></textarea></details>
     </div>
     <p class="aviso" id="e3" hidden></p>
     <div class="nav-paso"><button class="btn btn-linea" type="button" data-prev>← Back</button><button class="btn btn-pino" type="button" data-next>Review booking →</button></div>
    </div>
    <div class="panel" data-step="4" hidden>
-    <h2>Check your booking before sending it</h2>
+    <h2>Here&#39;s your booking</h2>
     <dl class="revision" id="revision"></dl>
+    <div class="trf-box">
+     <p><span>Deposit (40%)</span><b id="trf-senal">0 €</b></p>
+     <p class="iban-fila"><span>Bank transfer to:</span><b class="iban">ES75 0182 5332 1302 0098 6129 · BBVA</b><button type="button" class="copiar-iban" id="copiar-iban" data-iban="ES7501825332130200986129"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Copy</span></button></p>
+     <p class="trf-comp">Send us the transfer receipt on WhatsApp.</p>
+    </div>
     <div class="cond-box">
      <h3>Conditions</h3>
-     <ul><li>Your booking is confirmed once you pay a 40% deposit. We will tell you how on WhatsApp.</li><li>Cancel at least 2 hours in advance and we refund the deposit.</li><li>To take the gear you leave a security deposit, returned when you bring it back. We explain the conditions at the hut.</li><li>Bring cash: we do not take cards and there are no cash machines in the area.</li></ul>
+     <ul><li>Cancel at least 2 hours in advance and we refund the deposit.</li><li>To take the gear you leave a security deposit, returned when you bring it back. We explain the conditions at the hut.</li><li>Bring cash: there are no cash machines in the area and phone signal can be patchy.</li></ul>
     </div>
+    <p class="regalo-4" id="regalo-4" hidden>Booking online gets you 10% off in the shop.</p>
     <label class="check"><input type="checkbox" id="f-ok" name="ok"><span>I accept the conditions and understand the booking is confirmed once the deposit is paid.</span></label>
     <p class="aviso" id="e4" hidden></p>
     <div class="nav-paso"><button class="btn btn-linea" type="button" data-prev>← Back</button><button class="btn btn-rojo btn-enviar" type="button" id="enviar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>Send on WhatsApp</button></div>
-    <p class="ayuda" style="text-align:right">WhatsApp will open with your booking written out. Just press send.</p>
+    <p class="ayuda nota-envio">WhatsApp will open with your booking written out. Just press send.</p>
    </div>
   </form>
   <aside class="resumen" id="resumen" aria-live="polite">
@@ -200,8 +203,8 @@
    </div>
    <p class="regalo" id="r-regalo" hidden>Booking online gets you 10% off in the shop.</p>
    <button class="btn-vaciar" type="button" id="vaciar" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></svg><span>Clear booking</span></button>
-   <a class="res-info" href="../../en/#preguntas" data-volver>Opening hours, rules and FAQs →</a>
-   <a class="res-wa" href="https://wa.me/34697600852?text=Hello%2C%20I%20have%20a%20question%20about%20hiring%20gear." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>Questions? WhatsApp 697 600 852</a>
+   <a class="res-info" href="../../en/#preguntas" data-volver>Opening hours, rules and FAQs</a>
+   <a class="res-wa" href="https://wa.me/34668504599?text=Hello%2C%20I%20have%20a%20question%20about%20hiring%20gear." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>Questions? WhatsApp 668 504 599</a>
   </aside>
  </div>
 </section>
@@ -210,20 +213,20 @@
  <div class="wrap">
   <div class="pie-grid">
    <div class="pie-marca"><img class="logo" src="../../img/logo-160.webp" alt="Logo Virgen de las Nieves" loading="lazy" width="84" height="84"><p class="pie-desde">Since 1988</p><a class="btn btn-rojo" style="margin-top:16px" href="../../en/book/" data-book><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Book</a></div>
-   <div class="pie-nav"><h2 class="pie-h">Menu</h2><p><a href="../../en/#material">Gear and prices</a></p><p><a href="../../en/#opiniones">Reviews</a></p><p><a href="../../en/experiences/">Experiences</a></p><p><a href="../../en/#donde">Find us</a></p><p><a href="../../en/#quienes-somos">About us</a></p><p><a href="../../en/#preguntas">FAQ</a></p><p><a href="../../en/book/" data-book>Book</a></p></div>
-   <div class="pie-cont"><h2 class="pie-h">Contact</h2><p><a href="https://wa.me/34697600852">WhatsApp 697 600 852</a></p><p>Carretera de Hoya de la Mora, 18196 Sierra Nevada (Granada), Spain</p></div>
-   <div class="pie-hor"><h2 class="pie-h">Opening hours</h2><p>Mon to Thu: 9:00 to 17:00</p><p>Fri, Sat, Sun and holidays: 8:00 to 18:00</p></div>
+   <div class="pie-nav"><h2 class="pie-h">Menu</h2><p><a href="../../en/#material">Gear and prices</a></p><p><a href="../../en/#opiniones">Reviews</a></p><p><a href="../../en/experiences/">Experiences</a></p><p><a href="../../en/#donde">Find us</a></p><p><a href="../../en/about-us/">About us</a></p><p><a href="../../en/#preguntas">FAQ</a></p><p><a href="../../en/book/" data-book>Book</a></p></div>
+   <div class="pie-cont"><h2 class="pie-h">Contact</h2><p><a href="https://wa.me/34668504599">WhatsApp 668 504 599</a></p><p>Carretera de Hoya de la Mora, 18196 Sierra Nevada (Granada), Spain</p><p class="pie-redes"><a href="https://www.tiktok.com/@virgen.de.las.nieves0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.4V6.7a4.6 4.6 0 0 1-4.4-4.7Z"/></svg>TikTok</a></p></div>
+   <div class="pie-hor"><h2 class="pie-h">Opening hours</h2><p>Mon to Thu: 9:00 to 17:00</p><p>Fri, Sat, Sun and public holidays: 8:00 to 18:00</p></div>
   </div>
   <div class="marca" aria-hidden="true">Virgen de las <span class="s">Nieves</span></div>
   <div class="legal"><span>© 2026 Alquiler Virgen de las Nieves. All rights reserved.</span><span>Website by Thais Mirlei</span></div>
  </div>
 </footer>
 <button class="arriba" id="arriba" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<a class="wa" id="wa-flot" href="https://wa.me/34697600852?text=Hello%2C%20I%20have%20a%20question%20about%20hiring%20gear." target="_blank" rel="noopener" aria-label="Message us on WhatsApp" title="Message us on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg></a>
+<a class="wa" id="wa-flot" href="https://wa.me/34668504599?text=Hello%2C%20I%20have%20a%20question%20about%20hiring%20gear." target="_blank" rel="noopener" aria-label="Message us on WhatsApp" title="Message us on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg></a>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="View larger photo" hidden>
  <div class="lb-caja">
   <button type="button" class="lb-x" data-lb-cerrar aria-label="Close">×</button>
-  <img id="lb-img" alt="">
+  <div class="lb-foto"><img id="lb-img" alt=""><button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous photo" hidden>‹</button><button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next photo" hidden>›</button><div class="lb-dots" id="lb-dots" aria-hidden="true" hidden></div></div>
   <div class="lb-pie"><b id="lb-nombre"></b><button type="button" class="btn btn-pino" id="lb-res"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add</span></button></div>
  </div>
 </div>
@@ -237,8 +240,8 @@
   <div class="acc"><button class="btn btn-pino" type="button" id="m-copiar"></button></div>
  </div>
 </div>
-<script>window.VN={"lang": "en", "anadido": "Added", "anadir": "Add", "quitar": "Remove one", "ahora": "Now at Hoya de la Mora", "wx": {"sol": "sunny", "nubes": "partly cloudy", "cubierto": "overcast", "niebla": "fog", "lluvia": "rain", "nieve": "snowing", "tormenta": "thunderstorm"}, "alt_txt": "2,550 metres up.", "root": "../../", "wa": "34697600852", "maps_q": "Alquiler Virgen de las Nieves, Hoya de la Mora, Sierra Nevada", "maps_ll": "37.0937,-3.3868", "maps_url": "https://share.google/ktGNbixt7T6AP44g0", "festivos": ["2026-12-07", "2026-12-08", "2026-12-25", "2027-01-01", "2027-01-06", "2027-03-01", "2027-03-25", "2027-03-26"], "manana": "Tomorrow", "products": [{"id": "trineo-infantil", "cat": "trineos", "img": "trineo-infantil", "price": {"h1": 10, "h2": 15, "dia": 20}, "name": "Kids' single sledge", "name_es": "Trineo individual infantil"}, {"id": "trineo-doble", "cat": "trineos", "img": "trineos-profesionales-freno", "price": {"h1": 10, "h2": 15, "dia": 20}, "name": "Double sledge", "name_es": "Trineo doble"}, {"id": "trineo-cuadruple", "cat": "trineos", "img": "trineos-de-colores", "price": {"h1": 20, "h2": 30, "dia": 50}, "name": "Four-seater sledge", "name_es": "Trineo cuádruple"}, {"id": "snow", "cat": "nieve", "img": "alquiler-snowboard-sierra-nevada", "price": {"dia": 20}, "name": "Snowboard with boots", "name_es": "Snowboard con botas"}, {"id": "esqui", "cat": "nieve", "img": "alquiler-esqui-iniciacion", "price": {"dia": 15}, "name": "Beginner skis with boots and poles", "name_es": "Esquí de iniciación con botas y bastones"}, {"id": "pantalon", "cat": "ropa", "img": "pantalon-de-nieve", "price": {"dia": 10}, "name": "Snow trousers", "name_es": "Pantalón de nieve"}, {"id": "mono", "cat": "ropa", "img": "alquiler-mono-nieve-infantil", "price": {"dia": 15}, "name": "Snowsuit", "name_es": "Mono de nieve"}, {"id": "botas", "cat": "ropa", "img": null, "price": {"dia": 10}, "name": "Snow boots (après-ski)", "name_es": "Botas de nieve (après-ski)"}, {"id": "fotos", "cat": "extras", "img": "sesion-de-fotos-en-la-nieve", "price": {"fijo": 35}, "name": "Snow photo session", "name_es": "Sesión de fotos en la nieve"}], "dur_short": {"h1": "1 h", "h2": "2 h", "dia": "day", "fijo": "session"}, "dur_es": {"h1": "1 h", "h2": "2 h", "dia": "día", "fijo": "sesión"}, "t": {"hora_elige": "Choose a time", "hora_ph": "Choose the day first", "paso_de": "Step {n} of 4", "toast_ok": "added to your booking", "toast_dia": "Now pick the day and time.", "festivo": "public holiday", "a": "to", "elige_dia": "Pick a day to see the opening hours.", "v_fecha": "Choose a day from tomorrow onwards.", "v_hora": "Choose the time you will collect the gear.", "v_items": "Add at least one item to your booking.", "v_nombre": "Enter your name.", "v_tel": "That phone number does not look valid. Check the country code and the number. If your country is not listed, choose Other country and type it with its code, e.g. +48 512 345 678.", "tel_ok": "Phone number OK", "tel_ph_local": "Your number", "v_tallas": "Tell us the clothing and boot sizes.", "v_ok": "Tick the conditions box to send.", "r_cuando": "Pick-up", "r_material": "Gear", "r_datos": "Your details", "r_total": "Total", "r_senal": "deposit", "r_personas": "people", "editar": "Change", "revisar_mat": "Review gear ({n})", "art1": "item", "artn": "items", "paso": "Step", "b_next": ["Choose gear", "Your details", "Review"], "enviar_corto": "Send on WhatsApp", "m_t": "Scan the code with your phone", "m_p": "Point your phone camera at the code: WhatsApp will open with your booking written out. Just press send. Or copy the booking and send it to +34 697 600 852.", "m_copiar": "Copy booking", "m_copiado": "Copied", "m_abrir": "Open WhatsApp again"}};</script>
-<script src="../../js/site.js?v=a92d62da" defer></script>
-<script src="../../js/book.js?v=a92d62da" defer></script>
+<script>window.VN={"aviso_csv": "", "iban": "ES75 0182 5332 1302 0098 6129", "banco": "BBVA", "maxq": {"trineo-infantil": 6, "trineo-doble": 50, "trineo-cuadruple": 1, "snow": 10, "esqui": 10}, "lang": "en", "anadido": "Added", "anadir": "Add", "quitar": "Remove one", "ahora": "Now at Hoya de la Mora", "wx": {"sol": "sunny", "nubes": "partly cloudy", "cubierto": "overcast", "niebla": "fog", "lluvia": "rain", "nieve": "snowing", "tormenta": "thunderstorm"}, "alt_txt": "At 2,550 metres.", "root": "../../", "wa": "34668504599", "maps_q": "Alquiler Virgen de las Nieves, Hoya de la Mora, Sierra Nevada", "maps_ll": "37.0937,-3.3868", "maps_url": "https://share.google/ktGNbixt7T6AP44g0", "festivos": ["2026-12-07", "2026-12-08", "2026-12-25", "2027-01-01", "2027-01-06", "2027-03-01", "2027-03-25", "2027-03-26", "2027-12-06", "2027-12-08", "2027-12-25"], "manana": "Tomorrow", "products": [{"id": "trineo-infantil", "cat": "trineos", "img": "producto-trineo-infantil", "price": {"h1": 10, "h2": 15, "dia": 20}, "name": "Kids' single sledge", "name_es": "Trineo individual infantil", "max": 6}, {"id": "trineo-doble", "cat": "trineos", "img": "producto-trineo-doble", "price": {"h1": 10, "h2": 15, "dia": 20}, "name": "Double sledge", "name_es": "Trineo doble", "max": 50}, {"id": "trineo-cuadruple", "cat": "trineos", "img": "producto-trineo-cuadruple", "price": {"h1": 20, "h2": 30, "dia": 50}, "name": "Four-seater sledge", "name_es": "Trineo cuádruple", "max": 1}, {"id": "snow", "cat": "nieve", "img": "alquiler-snowboard-sierra-nevada", "price": {"dia": 20}, "name": "Snowboard with boots", "name_es": "Snowboard con botas", "max": 10}, {"id": "esqui", "cat": "nieve", "img": "alquiler-esqui-iniciacion", "price": {"dia": 15}, "name": "Beginner skis with boots and poles", "name_es": "Esquí de iniciación con botas y bastones", "max": 10}, {"id": "pantalon", "cat": "ropa", "img": "producto-pantalon", "price": {"dia": 10}, "name": "Snow trousers", "name_es": "Pantalón de nieve", "max": 20}, {"id": "mono", "cat": "ropa", "img": "producto-mono", "price": {"dia": 15}, "name": "Snowsuit", "name_es": "Mono de nieve", "max": 20}, {"id": "botas", "cat": "ropa", "img": "producto-botas", "price": {"dia": 10}, "name": "Snow boots (après-ski)", "name_es": "Botas de nieve (après-ski)", "max": 20}, {"id": "fotos", "cat": "extras", "img": "sesion-de-fotos-en-la-nieve", "price": {"fijo": 35}, "name": "Snow photo session", "name_es": "Sesión de fotos en la nieve", "max": 20}], "dur_short": {"h1": "1 h", "h2": "2 h", "dia": "day", "fijo": "session"}, "dur_es": {"h1": "1 h", "h2": "2 h", "dia": "día", "fijo": "sesión"}, "t": {"hora_elige": "Choose a time", "hora_ph": "Choose the day first", "paso_de": "Step {n} of 4", "toast_ok": "added to your booking", "toast_dia": "Now pick the day and time.", "festivo": "public holiday", "a": "to", "elige_dia": "Pick a day to see the opening hours.", "v_fecha": "Choose a day from tomorrow onwards.", "v_hora": "What time will you pick it up?", "v_items": "Add something to continue.", "v_nombre": "Enter your name.", "v_tel": "Check the phone number and country code.", "tel_ok": "Phone number OK", "tel_ph_local": "Your number", "v_tallas": "Tell us the clothing and boot sizes.", "v_ok": "Just accept the conditions.", "r_cuando": "Pick-up", "r_material": "Gear", "r_datos": "Your details", "r_total": "Total", "r_senal": "deposit", "r_personas": "people", "editar": "Change", "revisar_mat": "Review gear ({n})", "art1": "item", "artn": "items", "paso": "Step", "b_next": ["Choose gear", "Your details", "Review"], "enviar_corto": "Send on WhatsApp", "m_t": "Scan the code with your phone", "m_p": "Point your phone camera at the code: WhatsApp will open with your booking written out. Just press send. Or copy the booking and send it to +34 668 504 599.", "m_copiar": "Copy booking", "m_copiado": "Copied", "copiado": "Copied", "m_abrir": "Open WhatsApp again"}};</script>
+<script src="../../js/site.js?v=409de30f" defer></script>
+<script src="../../js/book.js?v=409de30f" defer></script>
 </body>
 </html>
