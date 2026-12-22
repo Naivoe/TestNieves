@@ -20,15 +20,15 @@ img.foto-entera{object-fit:contain!important;object-position:50% 50%!important;t
 .hero-der{display:flex;flex-direction:column;min-width:0}
 .hero-der .hero-rating{margin-top:22px;align-self:center}
 /* bloque «Hoy en Hoya de la Mora» (textos desde la hoja) */
-.hoy{display:inline-flex;flex-direction:column;gap:6px;margin:4px 0 24px;padding:12px 16px 13px;border-radius:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;max-width:520px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+#hoy{display:inline-flex;flex-direction:column;gap:6px;margin:4px 0 24px;padding:12px 16px 13px;border-radius:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;max-width:520px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
 .hoy-t{margin:0 0 2px;font-weight:700;font-size:18px;letter-spacing:.01em}
 .hoy-l{margin:0;display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.35;overflow-wrap:anywhere}
 .hoy-l[hidden]{display:none}
 .hoy-l svg{width:18px;height:18px;flex:none;margin-top:2px;opacity:.95}
-@media (min-width:641px) and (max-height:700px){.hoy{margin-bottom:18px;padding:10px 14px 11px}.hoy-t{font-size:17px}.hoy-l{font-size:15px}}
-@media (max-width:640px){.hoy{display:flex;max-width:none;margin-bottom:20px}.hoy-t{font-size:17px}.hoy-l{font-size:15px}}
+@media (min-width:641px) and (max-height:700px){#hoy{margin-bottom:18px;padding:10px 14px 11px}.hoy-t{font-size:17px}.hoy-l{font-size:15px}}
+@media (max-width:640px){#hoy{display:flex;max-width:none;margin-bottom:20px}.hoy-t{font-size:17px}.hoy-l{font-size:15px}}
 /* tablet: bloque del día y cuadro de días a todo el ancho */
-@media (min-width:641px) and (max-width:1000px){.hoy{display:flex;max-width:none}.rapida{max-width:none}}
+@media (min-width:641px) and (max-width:1000px){#hoy{display:flex;max-width:none}.rapida{max-width:none}}
 /* «(Más popular)» siempre junto al nombre del trineo */
 .cards .card .cuerpo h3 .extra.pop{display:inline;margin-top:0;white-space:nowrap}
 .cards .card .cuerpo h3 .extra.pop{font-weight:700;color:inherit}
@@ -36,10 +36,10 @@ img.foto-entera{object-fit:contain!important;object-position:50% 50%!important;t
 @property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
 @keyframes hoy-giro{to{--ang:360deg}}
 @keyframes hoy-ping{0%{transform:scale(1);opacity:.9}80%,100%{transform:scale(2.6);opacity:0}}
-.hoy{position:relative;border-color:rgba(227,38,47,.55);box-shadow:0 0 26px rgba(227,38,47,.35),inset 0 0 0 1px rgba(227,38,47,.25)}
-.hoy::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:2.5px;background:conic-gradient(from var(--ang),rgba(227,38,47,0) 0deg,#E3262F 50deg,#ffb3b6 80deg,#E3262F 100deg,rgba(227,38,47,0) 150deg,rgba(227,38,47,0) 360deg);filter:drop-shadow(0 0 4px rgba(227,38,47,.9));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:hoy-giro 7s linear infinite;pointer-events:none}
-.hoy #hoy-carretera{position:relative;font-weight:600}
-.hoy #hoy-carretera svg{display:none}
-.hoy #hoy-carretera::before{content:"";width:9px;height:9px;border-radius:50%;background:#3FA0FF;flex:none;margin:6px 5px 0;box-shadow:0 0 0 1.5px rgba(0,0,0,.25)}
-.hoy #hoy-carretera::after{content:"";position:absolute;left:5px;top:6px;width:9px;height:9px;border-radius:50%;border:1.5px solid #3FA0FF;box-sizing:border-box;animation:hoy-ping 1.8s cubic-bezier(0,0,.2,1) infinite;pointer-events:none}
-@media (prefers-reduced-motion:reduce){.hoy::before{animation:none;background:none;padding:0}.hoy #hoy-carretera::after{animation:none;opacity:0}}
+#hoy{position:relative;border-color:rgba(227,38,47,.55);box-shadow:0 0 26px rgba(227,38,47,.35),inset 0 0 0 1px rgba(227,38,47,.25)}
+#hoy::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:2.5px;background:conic-gradient(from var(--ang),rgba(227,38,47,0) 0deg,#E3262F 50deg,#ffb3b6 80deg,#E3262F 100deg,rgba(227,38,47,0) 150deg,rgba(227,38,47,0) 360deg);filter:drop-shadow(0 0 4px rgba(227,38,47,.9));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:hoy-giro 7s linear infinite;pointer-events:none}
+#hoy #hoy-carretera{position:relative;font-weight:600}
+#hoy #hoy-carretera svg{display:none}
+#hoy #hoy-carretera::before{content:"";width:9px;height:9px;border-radius:50%;background:#3FA0FF;flex:none;margin:6px 5px 0;box-shadow:0 0 0 1.5px rgba(0,0,0,.25)}
+#hoy #hoy-carretera::after{content:"";position:absolute;left:5px;top:6px;width:9px;height:9px;border-radius:50%;border:1.5px solid #3FA0FF;box-sizing:border-box;animation:hoy-ping 1.8s cubic-bezier(0,0,.2,1) infinite;pointer-events:none}
+@media (prefers-reduced-motion:reduce){#hoy::before{animation:none;background:none;padding:0}#hoy #hoy-carretera::after{animation:none;opacity:0}}
