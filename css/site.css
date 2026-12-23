@@ -48,3 +48,7 @@ img.foto-entera{object-fit:contain!important;object-position:50% 50%!important;t
 @media (min-width:351px){#dur-box .seg button{white-space:nowrap;min-width:0}}
 /* texto largo de trineos que solo van por día completo: que parta en dos líneas y no se salga */
 .prod.nodur .pprecio{white-space:normal;line-height:1.3}
+/* días cerrados (desde la hoja) */
+.dia.cerrado{background:var(--nieve);border-style:dashed;color:var(--gris);cursor:not-allowed;opacity:.75}
+.dia.cerrado:hover{transform:none;border-color:var(--linea)}
+.dia.cerrado small{color:#b3261e}
